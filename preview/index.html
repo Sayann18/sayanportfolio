@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sayan Chakraborty — Computer Science Undergraduate</title>
+  <meta name="description" content="Sayan Chakraborty is a full-stack developer, AI intern at FlyRank AI, and cybersecurity student at Haldia Institute of Technology. Explore VerifAI and PrivacyLens AI.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Sayan Chakraborty — Developer Portfolio">
+  <meta property="og:description" content="Full-stack development, AI and cybersecurity. Explore my projects and get in touch.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff" href="assets/fonts/poppins-700.woff" crossorigin>
+    <script>
+    (() => {
+      let pref;
+      try { pref = localStorage.getItem("sayan-theme"); } catch {}
+      const isDark = pref ? pref === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V8.99h3.42v1.57h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.42a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zm1.78 13.03H3.56V8.99h3.56v11.46zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.72C24 .77 23.21 0 22.23 0z"/></symbol>
+<symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="currentColor"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 1.8v2M12 20.2v2M1.8 12h2m16.4 0h2M4.8 4.8l1.4 1.4m11.6 11.6 1.4 1.4M4.8 19.2l1.4-1.4M17.8 6.2l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M20.84 13A9 9 0 0 1 11 3.16 9.02 9.02 0 1 0 20.84 13Z"/></symbol>
+<symbol id="i-resume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 12h8M8 16h6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 7.91 6.15a1.8 1.8 0 0 0 2.18 0L21 6"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.9"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect x="8" y="8" width="13" height="13" rx="2.6"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-14-4 18"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8.5" ry="3.2"/><path d="M3.5 5v14a8.5 3.2 0 0 0 17 0V5M3.5 12a8.5 3.2 0 0 0 17 0"/></symbol>
+<symbol id="i-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="m6 9 3 3-3 3m6 1h5"/></symbol>
+<symbol id="i-badge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><circle cx="12" cy="8.5" r="6.5"/><path d="M7 13 5.5 22l6.5-3 6.5 3-1.5-9"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M10 13a5 5 0 0 0 7.55.54l3-3a5 5 0 0 0-7.07-7.08l-1.72 1.72m2.24 5.82a5 5 0 0 0-7.55-.54l-3 3a5 5 0 1 0 7.07 7.08l1.72-1.72"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="m3 10 9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2c0-3.3 3.2-5 8-5s8 1.7 8 5v2"/></symbol>
+<symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c3 3 9 3 12 0v-6M22 9v7"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 3h12v5a6 6 0 0 1-12 0ZM6 5H2v2c0 3 2 5 5.4 5M18 5h4v2c0 3-2 5-5.4 5M12 14v4m-5 3h10m-9 0c.5-2 2-3 4-3s3.5 1 4 3"/></symbol>
+<symbol id="i-frontend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect x="2" y="3" width="20" height="17" rx="2"/><path d="M2 8h20M9 8v12M6 5.5h.1M9 5.5h.1"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M2 21h20M4 21V6l7-3v18m0-12h9v12M7 10h.1M7 14h.1M7 18h.1M15 12h1m-1 4h1"/></symbol></defs></svg>
+<div class="wallpaper" aria-hidden="true"></div>
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="brand" aria-label="Sayan Chakraborty, home" href="#home"><svg viewBox="0 0 75 37" width="63" height="32" aria-hidden="true"><g transform="translate(6 2) skewX(-11)" fill="currentColor">
+    <path d="M30 3.3C26.8 1 22.1 0 16.9 0 8.1 0 2.4 4.1 2.4 10.6c0 5.9 5.2 7.8 11.1 8.8 4.8.8 6.1 1.5 6.1 3.1 0 1.8-2 2.9-5.2 2.9-4.1 0-8.1-1.4-11.1-3.7L0 28.6c3.4 2.9 8.5 4.5 15 4.5 9.1 0 14.5-4.1 14.5-10.9 0-5.2-3.3-7.8-10.7-9.1-5.1-.9-6.6-1.3-6.6-3 0-1.6 1.8-2.6 4.8-2.6 3.4 0 6.5 1 9.3 2.7Z"/>
+    <path d="M61.8 7.1C59.2 2.6 54.2 0 47.6 0 37.5 0 30 7 30 16.5s7.4 16.6 17.5 16.6c6.5 0 11.8-2.8 14.6-7.3l-7.1-5c-2 2.9-4.1 4-7.1 4-4.8 0-8.1-3.4-8.1-8.3 0-4.8 3.3-8.2 8.1-8.2 2.9 0 5.4 1.3 7.1 3.9Z"/>
+  </g>
+  <circle cx="69" cy="30.4" r="4.6" fill="#315BFF"/></svg></a>
+    <nav id="main-nav" aria-label="Primary navigation" class="glass">
+      <span class="nav-highlight" aria-hidden="true"></span>
+      <a href="#home"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-home"/></svg><span>Home</span></a>
+      <a href="#about" ><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-user"/></svg><span>About</span></a>
+      <a href="#education" ><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-school"/></svg><span>Education</span></a>
+      <a href="#tech-stack" ><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-layers"/></svg><span>Tech Stack</span></a>
+      <a href="#projects" ><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-grid"/></svg><span>Projects</span></a>
+      <a href="#contact" ><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-mail"/></svg><span>Contact</span></a>
+    </nav>
+    <button type="button" class="theme icon-button glass" aria-label="Switch to dark mode" title="Switch to dark mode"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-moon"/></svg><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-sun"/></svg></button>
+  </div>
+</header>
+<main id="main">
+  <section id="home" class="wrap hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title" tabindex="-1">
+        <span class="greeting">Hi, I’m</span>
+        <span class="full-name"><span>Sayan</span> <span>Chakraborty</span></span>
+      </h1>
+      <p class="role">Computer Science Undergraduate</p>
+      <p class="intro">Studying at <a class="inline-link" href="https://hithaldia.ac.in/" target="_blank" rel="noopener noreferrer">Haldia Institute of Technology</a>, specialising in Cyber Security.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="assets/Sayan-Chakraborty-Resume.pdf" target="_blank" rel="noopener" aria-label="View Resume (PDF)"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-resume"/></svg>View Resume</a>
+        <a class="btn glass" href="#contact"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-mail"/></svg>Contact Me</a>
+      </div>
+      <div class="profile-links">
+        <a class="intern glass" href="#experience" aria-label="AI Intern at FlyRank AI, see work experience"><span>Intern @</span><img src="assets/flyrank.jpg" width="23" height="23" alt="">FlyRank AI</a>
+        <span class="divider"></span>
+        <div class="socials">
+  <a href="https://github.com/Sayann18" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-github"/></svg></a>
+  <a href="https://www.linkedin.com/in/chakrabortysayan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-linkedin"/></svg></a>
+  <a href="https://www.instagram.com/amiisayan/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-instagram"/></svg></a>
+</div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="portrait">
+        <div class="portrait-rim glass">
+          <div class="portrait-crop"><img src="assets/sayan-portrait.webp" width="1536" height="1536" alt="Sayan Chakraborty" fetchpriority="high"></div>
+        </div>
+        <div class="availability glass"><span></span>Open to Opportunities</div>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="wrap section" aria-labelledby="about-title">
+    <div class="heading"><h2 id="about-title">About <span>Me</span></h2></div>
+    <div class="glass panel about-panel">
+      <p>I build web applications that help people check what they read online. My favourite part is the backend work, from finding reliable sources for a news claim to tracing a privacy warning back to the exact words in a policy.</p>
+      <p>I’m studying algorithms and system design, with a focus on making AI applications secure and reliable. Outside of software, I follow geopolitics and the role technology plays in global affairs.</p>
+    </div>
+  </section>
+  <section id="education" class="wrap section" aria-labelledby="education-title">
+    <div class="heading"><h2 id="education-title">Academic <span>Journey</span></h2></div>
+    <div class="education-items">
+      <article class="glass degree">
+        <span class="school-icon"><img width="80" height="80" src="assets/hit.webp" alt="" loading="lazy"></span>
+        <div class="study">
+          <h3>Bachelor of Technology</h3>
+          <p><a class="inline-link" href="https://hithaldia.ac.in/" target="_blank" rel="noopener noreferrer">Haldia Institute of Technology</a> <span class="place">Haldia, West Bengal</span></p>
+          <p>Computer Science &amp; Engineering · Cyber Security</p>
+        </div>
+        <div class="grade"><strong>8.67 / 10</strong><span>CGPA through semester 4</span></div>
+        <div class="period"><strong>2024 – 2028</strong><span class="current">Pursuing</span></div>
+      </article>
+      <article class="glass degree">
+        <span class="school-icon"><img width="80" height="80" src="assets/bhs.webp" alt="" loading="lazy"></span>
+        <div class="study">
+          <h3>Higher Secondary (Class XII)</h3>
+          <p><a class="inline-link" href="https://school.banglarshiksha.gov.in/ws/website/index/19121207805" target="_blank" rel="noopener noreferrer">Badanganj High School</a> <span class="place">Badanganj, West Bengal</span></p>
+          <p>Science stream · WBCHSE</p>
+        </div>
+        <div class="grade"><strong>79%</strong></div>
+        <div class="period"><strong>2022 – 2024</strong><span>Completed</span></div>
+      </article>
+      <article class="glass degree">
+        <span class="school-icon"><img width="80" height="80" src="assets/bhs.webp" alt="" loading="lazy"></span>
+        <div class="study">
+          <h3>Secondary (Class X)</h3>
+          <p><a class="inline-link" href="https://school.banglarshiksha.gov.in/ws/website/index/19121207805" target="_blank" rel="noopener noreferrer">Badanganj High School</a> <span class="place">Badanganj, West Bengal</span></p>
+          <p>WBBSE</p>
+        </div>
+        <div class="grade"><strong>87.14%</strong></div>
+        <div class="period"><strong>2022</strong><span>Completed</span></div>
+      </article>
+    </div>
+  </section>
+  <section id="tech-stack" class="wrap section" aria-labelledby="tech-stack-title">
+    <div class="heading"><h2 id="tech-stack-title">Tech <span>Stack</span></h2></div>
+    <div class="skill-grid">
+      <article class="glass panel skill tone-0"><div class="mini-title"><span class="tile"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-code"/></svg></span><h3>Languages</h3></div><ul class="tags"><li>Python</li><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li></ul></article>
+      <article class="glass panel skill tone-1"><div class="mini-title"><span class="tile"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-frontend"/></svg></span><h3>Frontend</h3></div><ul class="tags"><li>HTML</li><li>CSS</li><li>React.js</li><li>Next.js</li><li>Tailwind CSS</li></ul></article>
+      <article class="glass panel skill tone-2"><div class="mini-title"><span class="tile"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-layers"/></svg></span><h3>Backend</h3></div><ul class="tags"><li>FastAPI</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li></ul></article>
+      <article class="glass panel skill tone-3"><div class="mini-title"><span class="tile"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-db"/></svg></span><h3>Databases</h3></div><ul class="tags"><li>MongoDB</li><li>MySQL</li></ul></article>
+      <article class="glass panel skill tone-4"><div class="mini-title"><span class="tile"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-tools"/></svg></span><h3>Developer Tools</h3></div><ul class="tags"><li>Git</li><li>GitHub</li><li>Linux</li><li>VS Code</li><li>Figma</li></ul></article>
+    </div>
+  </section>
+  <section id="projects" class="wrap section" aria-labelledby="projects-title">
+    <div class="heading"><h2 id="projects-title">Featured <span>Projects</span></h2></div>
+    <div id="project-showcase" aria-label="Project showcase" role="region" aria-roledescription="carousel">
+      <div class="switcher glass" role="tablist" aria-label="Select project">
+        <button id="tab-verifai" type="button" role="tab" aria-selected="true" aria-controls="show-verifai" tabindex="0">VerifAI</button><button id="tab-privacylens" type="button" role="tab" aria-selected="false" aria-controls="show-privacylens" tabindex="-1">PrivacyLens AI</button>
+      </div>
+      <article id="show-verifai" class="glass panel project" role="tabpanel" aria-labelledby="tab-verifai" >
+        <div class="project-body">
+          <h3>News fact-checker</h3>
+          <p>Paste a claim or article to see a verdict alongside the reports behind it. VerifAI searches for evidence with Tavily and compares sources using a language model on Groq. It flags inconclusive claims as unverifiable.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>React</li><li>NLP</li></ul>
+          <div class="project-actions">
+            <a class="btn primary" href="https://github.com/Sayann18/Verifai" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-github"/></svg>View on GitHub</a>
+          </div>
+        </div>
+        <div class="project-preview"><img width="1900" height="858" loading="lazy" src="assets/verifai.webp" alt="The VerifAI claim search and trending news page" draggable="false"></div>
+      </article>
+      <article id="show-privacylens" class="glass panel project" role="tabpanel" aria-labelledby="tab-privacylens" hidden>
+        <div class="project-body">
+          <h3>Privacy policy analyser</h3>
+          <p>Submit a link, document or screenshot to find clauses about data sharing, fees and refunds. PrivacyLens AI uses OCR to read scans and highlights the wording behind each finding so you can check it in context.</p>
+          <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>FastAPI</li><li>Python</li></ul>
+          <div class="project-actions">
+            <a class="btn primary" href="https://github.com/Sayann18/PrivacyLens-AI" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-github"/></svg>View on GitHub</a>
+          </div>
+        </div>
+        <div class="project-preview"><img width="1900" height="858" loading="lazy" src="assets/privacylens.webp" alt="PrivacyLens AI dashboard showing the policy analysis input" draggable="false"></div>
+      </article>
+    </div>
+  </section>
+  <section id="experience" class="wrap section" aria-labelledby="experience-title">
+    <div class="heading"><h2 id="experience-title">Work <span>Experience</span></h2></div>
+    <article class="glass panel job">
+      <img src="assets/flyrank.jpg" width="72" height="72" alt="" loading="lazy">
+      <div><h3>AI Intern</h3><p><a class="inline-link" href="https://flyrank.ai/" target="_blank" rel="noopener noreferrer">FlyRank AI</a> · Remote</p></div>
+      <p class="dates">July 2026 – Present</p>
+      <div class="job-info">
+        <p>I build Python pipelines to prepare data, test model outputs and automate routine checks. I use Git to share changes and review results with the team.</p>
+      </div>
+    </article>
+  </section>
+  <section id="achievements" class="wrap section" aria-labelledby="achievements-title">
+    <div class="heading"><h2 id="achievements-title">Academic <span>Achievements</span></h2></div>
+    <div class="achievement-grid"><article class="glass panel achievement tone-2"><div class="mini-title"><span class="tile"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-school"/></svg></span><h3>Tuition Fee Waiver Scholar</h3></div><p>Earned a place at Haldia Institute of Technology through the merit-based TFW scheme.</p></article>
+<article class="glass panel achievement tone-4"><div class="mini-title"><span class="tile"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-trophy"/></svg></span><h3>HPF 2025 Scholar</h3></div><p>The Harsh and Payal Hada Foundation awarded me a scholarship after a merit review and interview.</p></article>
+<article class="glass panel achievement tone-1"><div class="mini-title"><span class="tile"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-building"/></svg></span><h3>Data Space Academy</h3></div><p>Selected for an industry visit to see how teams apply AI in software development.</p></article></div>
+  </section>
+  <section id="certifications" class="wrap section" aria-labelledby="certifications-title">
+    <div class="heading"><h2 id="certifications-title">Professional <span>Certifications</span></h2><a class="sub-link" href="https://www.credly.com/users/sayan-chakraborty.b2e45268/badges/credly" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-badge"/></svg>View on Credly</a></div>
+    <div class="certificate-list">
+      <a href="https://www.credly.com/badges/4ece1ca6-d77b-4404-9a5a-7ffe194a27cd/linked_in_profile" target="_blank" rel="noopener noreferrer" class="glass credential">
+        <span class="cert-mark"><img width="70" height="70" loading="lazy" src="assets/certificates/google.webp" alt=""></span>
+        <div class="credential-copy"><h3>Google Cloud</h3><p>Five certifications and skill badges covering cloud computing, networking, Compute Engine and Kubernetes.</p></div>
+        <span class="dates">May 2026</span><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-link"/></svg>
+      </a>
+      <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=237C35D944A9312F5125A07D1FF66A8549FB1D16CBD94A92F28E070E39954354" target="_blank" rel="noopener noreferrer" class="glass credential">
+        <span class="cert-mark"><img width="70" height="70" loading="lazy" src="assets/certificates/oracle.webp" alt=""></span>
+        <div class="credential-copy"><h3>Oracle Cloud Infrastructure 2025 AI Foundations Associate</h3><p>Foundations of AI, machine learning, generative AI and Oracle Cloud Infrastructure.</p></div>
+        <span class="dates">Apr 2026</span><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-link"/></svg>
+      </a>
+      <a href="https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gmf3ypEXBj2wvfQWC_ifobHAoMjQs9s6bKS_69ea65088e60d413d531726d_1776971251105_completion_certificate.pdf" target="_blank" rel="noopener noreferrer" class="glass credential">
+        <span class="cert-mark"><img width="70" height="70" loading="lazy" src="assets/certificates/tata.webp" alt=""></span>
+        <div class="credential-copy"><h3>Tata Cybersecurity Analyst Job Simulation</h3><p>Practised identifying threats and assessing risk through Forage.</p></div>
+        <span class="dates">Apr 2026</span><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-link"/></svg>
+      </a>
+      <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_69ea65088e60d413d531726d_1776969352007_completion_certificate.pdf" target="_blank" rel="noopener noreferrer" class="glass credential">
+        <span class="cert-mark"><img width="70" height="70" loading="lazy" src="assets/certificates/deloitte.webp" alt=""></span>
+        <div class="credential-copy"><h3>Deloitte Australia Cyber Job Simulation</h3><p>Worked through an incident response and security consulting exercise on Forage.</p></div>
+        <span class="dates">Apr 2026</span><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-link"/></svg>
+      </a>
+      <a href="https://cdn.pwskills.com/learn/certificates/fef55c60-82bb-43d2-b9f5-637f3dbfe57e.pdf" target="_blank" rel="noopener noreferrer" class="glass credential">
+        <span class="cert-mark"><img width="70" height="70" loading="lazy" src="assets/certificates/pw.webp" alt=""></span>
+        <div class="credential-copy"><h3>Basics of Data Analytics · PW Skills</h3><p>Fundamentals of data analysis, visualisation and statistics.</p></div>
+        <span class="dates">Apr 2025</span><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-link"/></svg>
+      </a>
+    </div>
+  </section>
+  <section id="contact" class="wrap section" aria-labelledby="contact-title">
+    <div class="heading"><h2 id="contact-title">Let’s <span>Connect</span></h2></div>
+    <p class="subtitle">Have a project in mind or an internship opportunity? I’d love to hear from you.</p>
+    <div class="contact-grid">
+      <div class="glass panel contact-info">
+        <div><h3><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-mail"/></svg>Email</h3><div class="email-row">
+          <a class="email" href="mailto:chakrabortysayan861@gmail.com">chakrabortysayan861@gmail.com</a>
+          <button id="copy" class="icon-button" type="button" aria-label="Copy email address" title="Copy email address"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-copy"/></svg><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-check"/></svg></button>
+          <span class="copy-status" role="status"></span>
+        </div></div>
+        <div><h3><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-pin"/></svg>Location</h3><p>Haldia, West Bengal, India</p></div>
+        <div><h3>Social Links</h3><div class="socials">
+  <a href="https://github.com/Sayann18" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-github"/></svg></a>
+  <a href="https://www.linkedin.com/in/chakrabortysayan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-linkedin"/></svg></a>
+  <a href="https://www.instagram.com/amiisayan/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-instagram"/></svg></a>
+</div></div>
+      </div>
+      <form id="message-form" class="glass panel" aria-label="Contact Sayan">
+        <div class="fields">
+          <label>Name<input type="text" required name="name" placeholder="Your name" autocomplete="name" maxlength="80" pattern=".*\S.*"></label>
+          <label>Email<input type="email" required name="email" placeholder="you@example.com" autocomplete="email" maxlength="180"></label>
+        </div>
+        <label>Message<textarea name="message" placeholder="What’s on your mind?" required rows="4" maxlength="500"></textarea></label>
+        <div class="form-controls">
+          <button class="btn primary" type="submit"><svg aria-hidden="true" class="icon" width="24" height="24"><use href="#i-mail"/></svg><span>Send Message</span></button>
+          <span id="count" aria-hidden="true">0 / 500</span>
+        </div>
+        <p role="status" id="send-status"></p>
+        <a id="email-backup" class="sub-link" href="mailto:chakrabortysayan861@gmail.com" hidden>Open in your email app</a>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer">
+  <p>© 2026 Sayan Chakraborty. All rights reserved.</p>
+  <p>Updated <time datetime="2026-12-26">26 Dec 2026</time></p>
+</footer>
+<button type="button" class="back-home" aria-label="Back to home" title="Back to home" inert>
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M5 15.5 12 8.5l7 7" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  </svg>
+</button>
+</body>
+</html>

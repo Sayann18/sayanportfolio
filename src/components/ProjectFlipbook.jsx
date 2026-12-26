@@ -239,7 +239,6 @@ const ProjectFlipbook = ({ projects }) => {
           </AnimatePresence>
         </div>
 
-        {/* LEFT ARROW */}
         <button
           type="button"
           className="project-nav-arrow project-nav-arrow--left"
@@ -250,7 +249,6 @@ const ProjectFlipbook = ({ projects }) => {
           <HiChevronLeft aria-hidden="true" />
         </button>
 
-        {/* RIGHT ARROW */}
         <button
           type="button"
           className="project-nav-arrow project-nav-arrow--right"
@@ -262,7 +260,6 @@ const ProjectFlipbook = ({ projects }) => {
         </button>
       </div>
 
-      {/* PAGINATION */}
       <div className="project-flipbook__controls">
         <div
           className="project-dots"

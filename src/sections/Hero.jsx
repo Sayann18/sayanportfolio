@@ -8,7 +8,6 @@ import {
   useMotionTemplate
 } from "framer-motion";
 
-// Define image paths using Vite's BASE_URL for public folder assets
 const profilePic = `${import.meta.env.BASE_URL}images/profile-pic.jpeg`;
 const profileDark = `${import.meta.env.BASE_URL}images/profile-dark.jpeg`;
 

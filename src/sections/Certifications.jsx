@@ -164,7 +164,6 @@ const Certifications = () => {
 
       </div>
 
-      {/* Date */}
       <span className="sm:ml-auto text-xs sm:text-sm text-purple-600 font-medium bg-purple-500/10 px-3 py-1 rounded-full border border-purple-500/20 w-fit shrink-0 mt-2 sm:mt-0">
         {cert.date}
       </span>

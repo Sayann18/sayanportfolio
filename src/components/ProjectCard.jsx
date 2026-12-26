@@ -20,7 +20,6 @@ const ProjectCard = ({ project }) => {
     <article className={`project-card project-card--${project.accent}`}>
       <div className="project-card__shine" aria-hidden="true" />
 
-      {/* HEADER */}
       <header className="project-card__header">
         <div className="project-card__identity">
           <div className="project-card__logo" aria-hidden="true">
@@ -41,7 +40,6 @@ const ProjectCard = ({ project }) => {
       </header>
 
       <div className="project-card__grid">
-        {/* LEFT */}
         <div className="project-card__copy">
           <p className="project-card__eyebrow">{project.eyebrow}</p>
 
